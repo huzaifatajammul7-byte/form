@@ -1,0 +1,67 @@
+body{
+    height: 100vh;
+    justify-content: center;
+    display: flex;
+    color: white;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+    padding: opx;
+    box-sizing: border-box;
+     background: linear-gradient(135deg, #0d47a1, #1976d2);
+}
+div{
+    border-collapse: collapse;
+    margin: auto;
+    outline: none;
+    /* background: #1a237e; */
+    /* border: 3px solid #00bcd4; */
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px ;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+}
+button{
+    padding: 10px 25px;
+    /* cursor: pointer; */
+    /* transition: 0.3s; */
+    color: black;
+}
+button:hover{
+    /* background-color: green; */
+    background-color: #00b4d8;
+    border-color: #00b4d8;
+    color: white;
+}
+div h1{
+    font-size: 28px;
+    color: #b0bec5;
+    margin-bottom: 30px;
+}
+
+div input ,
+div textarea{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid  #00bcd4;;
+    margin-bottom: 25px;
+    padding: 10px;
+    color: #fff;/
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+div input :focus,
+div textarea :focus{
+    border-color: #26c6da;
+}
+div textarea {
+  resize: none;
+  height: 80px;
+}
+p{
+    text-align: center;
+}
